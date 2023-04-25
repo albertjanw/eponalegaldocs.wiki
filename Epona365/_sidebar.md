@@ -1,4 +1,4 @@
-* [Configuration](configuration.md)
+* [Configuration](./configuration.md)
 * [Configure CDN](/Epona365/cdn.md)
 * [Installation](/Epona365/installation.md)
 * [Main](/Epona365/readme.md)
